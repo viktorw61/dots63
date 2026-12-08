@@ -1,0 +1,6 @@
+[user]
+	name = Viktor Wang
+	email = vinc7e504ntschmidt944w@gmail.com
+[alias]
+	st = status -sb
+	co = checkout
